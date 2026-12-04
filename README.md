@@ -16,6 +16,10 @@
 
 # Qiskit addon: multi-product formulas (MPF)
 
+> [!CAUTION]
+> This project will be archived and subsequently no longer maintained at the beginning of 2027.
+> The code remains available and may be continued to use as-is.
+
 ### Table of contents
 
 * [About](#about)
