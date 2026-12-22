@@ -34,7 +34,7 @@ dependencies = [
 
 [project.optional-dependencies]
 quimb = [
-    "quimb>=1.10.0, <2",
+    "quimb>=1.10.0, <1.16",
     "qiskit-quimb",
 ]
 tenpy = [
